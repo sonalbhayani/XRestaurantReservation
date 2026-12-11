@@ -25,7 +25,7 @@ export default function Serachbar() {
             className="w-full"
         />
 
-        <Button data="Search" />
+        <Button data="Search" id="searchBtn" />
     </div>
 
     

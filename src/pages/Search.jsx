@@ -1,5 +1,5 @@
 import NavBar from "../componets/Navbar";
-import Serachbar from "../componets/Serachbar";
+import Serachbar from "../componets/SearchBy";
 import Footer from "../componets/Footer";
 import Button from "../componets/Button";
 import { FaThumbsUp } from "react-icons/fa";

@@ -24,7 +24,7 @@ export default function Footer() {
                           <p>Get the link to download the app</p>
                           <div className="flex flex-row mt-5">
                             <InputBox name="phone_number" id="phone_number" placeholder="9829889298"/>
-                              <Button data="Send SMS" />
+                              <Button data="Send SMS" id="sms" />
                           </div>
                             <div className="flex flex-row mt-5">
                                 <div className="flex items-center w-[25%]  px-3 py-2 border border-gray-300 rounded-lg bg-black text-white p-3 rounded focus-within:border-blue-500 focus-within:ring-2 focus-within:ring-blue-500/20">
