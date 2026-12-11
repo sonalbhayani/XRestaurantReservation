@@ -1,7 +1,7 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Home from "./pages/Home";
 import Search from "./pages/Search";
-import SwiperSection from "./componets/SwiperSection";
+import MyBooking from "./pages/MyBooking";
 
 const router = createBrowserRouter([
   {
@@ -11,11 +11,12 @@ const router = createBrowserRouter([
   {
     path:"/search",
     element: <Search/>,
+  },
+  {
+    path:"/my-bookings",
+    element: <MyBooking/>
   }
-  // {
-  //   path:"/",
-  //   element:<SwiperSection/>
-  // }
+  
 ]);
 
 function App() {
