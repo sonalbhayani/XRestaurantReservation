@@ -55,9 +55,9 @@ export default function MyBooking() {
                                         {/* Restaurant Details */}
                                         <div className="flex-1 min-w-0">
 
-                                            <h2 className="text-sky-500 font-bold text-lg">
+                                            <h3 className="text-sky-500 font-bold text-lg">
                                                 {ele.restaurantName}
-                                            </h2>
+                                            </h3>
 
                                             <p className="font-semibold mt-2 text-sm md:text-base">
                                                 {ele.city}, {ele.state}
