@@ -1,38 +1,45 @@
-import { useState,useEffect } from "react"
 
-export default function useLocalstorage({key,initialValue}) {
-   const [storedValue, setStoredValue] = useState(() => {
-		try {
-			const item = window.localStorage.getItem(key);
-			return item ? JSON.parse(item) : (typeof initialValue === 'function' ? initialValue() : initialValue);
-		} catch (error) {
-			// If JSON parsing fails or access to localStorage is blocked, fallback to initialValue
-			return typeof initialValue === 'function' ? initialValue() : initialValue;
-		}
-	});
+import { useState, useEffect } from "react";
 
-	useEffect(() => {
-		try {
-			if (
-				storedValue === undefined ||
-				(Array.isArray(storedValue) && storedValue.length === 0)
-			) {
-				window.localStorage.removeItem(key);
-			} else {
-				window.localStorage.setItem(key, JSON.stringify(storedValue));
-			}
-		} catch (error) {
-			// ignore write errors
-		}
-	}, [key, storedValue]);
+export default function useLocalstorage({ key, initialValue }) {
 
-	const setValue = (value) => {
-		setStoredValue((currentValue) =>
-			typeof value === 'function' ? value(currentValue) : value
-		);
-	};
+  const [storedValue, setStoredValue] = useState(() => {
+    try {
+      const item = localStorage.getItem(key);
 
-	return [storedValue, setValue];
+      return item !== null
+        ? JSON.parse(item)
+        : typeof initialValue === "function"
+          ? initialValue()
+          : initialValue;
 
-    
+    } catch (error) {
+      console.error("Read error:", error);
+      return initialValue;
+    }
+  });
+
+  useEffect(() => {
+    try {
+      console.log("Saving key:", key);
+      console.log("Saving value:", storedValue);
+
+      localStorage.setItem(key, JSON.stringify(storedValue));
+
+      console.log("Saved successfully:", localStorage.getItem(key));
+
+    } catch (error) {
+      console.error("Write error:", error);
+    }
+  }, [key, storedValue]);
+
+  const setValue = (value) => {
+    setStoredValue((currentValue) =>
+      typeof value === "function"
+        ? value(currentValue)
+        : value
+    );
+  };
+
+  return [storedValue, setValue];
 }

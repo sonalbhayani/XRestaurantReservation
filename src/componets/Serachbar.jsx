@@ -1,11 +1,23 @@
 import SelectBox from "./SelectBox"
 import { FiSearch } from 'react-icons/fi';
 import Button from "./Button";
-import {useState} from 'react';
+import {useState,useEffect,useContext} from 'react';
+import { stateContext } from "../context/StateContext";
+import { getCities } from "../utils/helper";
+import { useNavigate } from "react-router-dom";
+import BookingModal from "./BookingModal";
 
 export default function Serachbar() {
-    const [state,setState]=useState([]);
-    const [city,setCity]=useState([]);
+
+    const {disable,stateList,citiesList,setState,setCity,fetchRestro,state,city}=useContext(stateContext);
+     const navigate=useNavigate();
+    const handleClick=(e)=>{
+        e.preventDefault();
+        fetchRestro();
+        navigate("/search");
+    
+    }
+   
     return (
         <div className="bg-white w-[90%] md:w-[70%] p-6 md:pt-10 rounded-xl mx-auto relative z-10">
     <div className="flex flex-col md:flex-row gap-3 items-center justify-center">
@@ -13,19 +25,25 @@ export default function Serachbar() {
             placeholder="State"
             name="state"
             id="state"
-            options={state}
+            options={stateList}
+            value={state}
             className="w-full"
+             disabled={false}
+             setFunction={setState}
         />
 
         <SelectBox
             placeholder="City"
             name="city"
             id="city"
-            options={city}
+            options={citiesList}
+            value={city}
             className="w-full"
+            disabled={disable}
+              setFunction={setCity}
         />
 
-        <Button data="Search" id="searchBtn" />
+        <Button data="Search" id="searchBtn" onClick={handleClick}/>
     </div>
 
     

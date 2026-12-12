@@ -1,3 +1,4 @@
+
 import NavBar from "../componets/Navbar";
 import Serachbar from "../componets/Serachbar";
 import RestaurantList from "../componets/RestaurantList";
@@ -6,158 +7,251 @@ import { TbBrightnessAutoFilled } from "react-icons/tb";
 import { IoMdAdd } from "react-icons/io";
 import Footer from "../componets/Footer";
 
-
 export default function Home() {
+
     return (
-        <div className="place-items-center">
+        <div className="w-full overflow-x-hidden">
+
+            {/* Hero Section */}
             <div className="bg-sky-100 min-h-[70vh] pb-10">
-                <NavBar/>
-                <div className="flex flex-col md:flex-row m-5  ml-50 justify-around place-items-center">
-                    <div className="md:w-[50%] w-full mb-20">
-                        <h3 className="text-gray-500 font-bold text-2xl mb-2">Skip the wait! Reserve Online</h3>
-                        <h1 className="text-black-500 font-bold text-4xl mb-4">Table <span className="text-sky-500">Reservation</span></h1>
-                        <p className="text-gray-500 text-l mb-2">Connect instantly with our platform to reseve tables at your favorite restaurants.</p>
-                        <button className="bg-sky-500 rounded p-2 mb-2 text-white">Find Restaurant</button>
+                <NavBar />
+
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8 w-[90%] lg:w-[80%] mx-auto py-10">
+
+                    <div className="w-full md:w-1/2 text-center md:text-left">
+                        <h3 className="text-gray-500 font-bold text-xl md:text-2xl mb-2">
+                            Skip the wait! Reserve Online
+                        </h3>
+
+                        <h1 className="text-black font-bold text-3xl md:text-4xl lg:text-5xl mb-4">
+                            Table <span className="text-sky-500">Reservation</span>
+                        </h1>
+
+                        <p className="text-gray-500 text-base md:text-lg mb-4">
+                            Connect instantly with our platform to reserve tables at your favorite restaurants.
+                        </p>
+
+                        <button className="bg-sky-500 rounded px-5 py-2 mb-2 text-white hover:bg-sky-600">
+                            Find Restaurant
+                        </button>
                     </div>
-                    <div className="md:w-[50%] w-full mb-5">
-                        <img src="sideImage.png" alt="cook image" className="w-[50%] "/>
+
+                    <div className="w-full md:w-1/2 flex justify-center">
+                        <img
+                            src="sideImage.png"
+                            alt="cook image"
+                            className="w-[70%] md:w-[85%] lg:w-[70%] object-contain"
+                        />
                     </div>
+
                 </div>
-                <div className="bg-white w-[70%] m-auto rounded">
-                    <Serachbar/>
-                    <RestaurantList/>
+
+                {/* Search Section */}
+                <div className="bg-white w-[95%] md:w-[85%] lg:w-[75%] mx-auto rounded-lg p-3 md:p-5">
+                    <Serachbar />
+                    <RestaurantList />
                 </div>
-                
-               
+
             </div>
-           <div className="w-full mt-10">
+
+            {/* Swiper Section */}
+            <div className="w-full mt-10">
                 <SwiperSection />
             </div>
-            <div className="bg-sky-100 min-h-[50vh] pb-10 my-10  place-items-center">
-                
-                <div className="flex flex-col md:flex-row m-5  ml-50 justify-around place-items-center">
-                   <div className="md:w-[50%] w-full mb-5">
-                        <img src="logo.jpg" alt="cook image" className="w-[50%] "/>
+
+            {/* About Section */}
+            <div className="bg-sky-100 min-h-[50vh] py-10 my-10">
+
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8 w-[90%] lg:w-[80%] mx-auto">
+
+                    <div className="w-full md:w-1/2 flex justify-center">
+                        <img
+                            src="logo.jpg"
+                            alt="restaurant"
+                            className="w-[70%] md:w-[85%] object-contain"
+                        />
                     </div>
-                    <div className="md:w-[50%] w-full m-20">
-                        <h3 className="text-sky-500 font-bold text-xl mb-2">EXPRINCE FINE DINNING AT ITS BEST</h3>
-                        <h1 className="text-black-500 font-bold text-4xl mb-4">Table <span className="text-sky-500">Reservation</span></h1>
-                        <p className="text-gray-500 text-l mb-2 ">we make dining memorable with seamless reservation system,Book your perfect table and enjoy an exception culinary experience with impeccable serveice.</p>
-                        <ul>
-                            <li><div className="flex flex-row  place-items-center">
-                                <TbBrightnessAutoFilled className="text-sky-500 mr-4 h-10"/> Easy Online Booking</div></li>
-                            <li><div className="flex flex-row  place-items-center"><TbBrightnessAutoFilled className="text-sky-500 mr-4 h-10"/> Speical Occasion Planning</div></li>
-                            <li><div className="flex flex-row  place-items-center"><TbBrightnessAutoFilled className="text-sky-500 mr-4 h-10"/> Instant Confirmation</div></li>
+
+                    <div className="w-full md:w-1/2">
+                        <h3 className="text-sky-500 font-bold text-lg md:text-xl mb-2">
+                            EXPERIENCE FINE DINING AT ITS BEST
+                        </h3>
+
+                        <h1 className="text-black font-bold text-3xl md:text-4xl mb-4">
+                            Table <span className="text-sky-500">Reservation</span>
+                        </h1>
+
+                        <p className="text-gray-500 text-base md:text-lg mb-4">
+                            We make dining memorable with a seamless reservation system.
+                            Book your perfect table and enjoy an exceptional culinary
+                            experience with impeccable service.
+                        </p>
+
+                        <ul className="space-y-3">
+                            <li className="flex items-center">
+                                <TbBrightnessAutoFilled className="text-sky-500 mr-4 h-8 w-8 shrink-0" />
+                                Easy Online Booking
+                            </li>
+
+                            <li className="flex items-center">
+                                <TbBrightnessAutoFilled className="text-sky-500 mr-4 h-8 w-8 shrink-0" />
+                                Special Occasion Planning
+                            </li>
+
+                            <li className="flex items-center">
+                                <TbBrightnessAutoFilled className="text-sky-500 mr-4 h-8 w-8 shrink-0" />
+                                Instant Confirmation
+                            </li>
                         </ul>
                     </div>
-                    
+
                 </div>
-                
-               
             </div>
-            <div className="bg-white w-[70%] place-items-center mb-10">
-                <h3 className="font-bold text-sky-500">Blog & News</h3>
-                <h1 className="font-bold text-4xl text-black-500">Read Our Latest News</h1>
-                <div className="flex flex-row gap-5 m-10">
-                    <div className="border-gray-500 rounded bg-gray-100">
-                        <img src="1.jpg" alt="logo" className="w-[400px] h-[200px] mb-3" />
-                        <p className="text-gray-500 pl-5">Dining | March 31,2026</p>
-                        <p className="text-sky-500 text-l pl-5">Top 5 Fine Dinning Experinces you Must Try</p>
-                        <div className="pl-5 flex flex-row gap-2 place-items-center mb-5">
-                            <img src="sideImage.png" alt="" className="w-10 h-10 rounded-full" />
-                            <p>Chef Jhon</p>
+
+            {/* Blog Section */}
+            <div className="w-[95%] md:w-[85%] lg:w-[75%] mx-auto mb-10">
+
+                <div className="text-center mb-8">
+                    <h3 className="font-bold text-sky-500">
+                        Blog & News
+                    </h3>
+
+                    <h1 className="font-bold text-2xl md:text-4xl text-black">
+                        Read Our Latest News
+                    </h1>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+                    {[1, 2, 3].map((item) => (
+                        <div key={item} className="rounded-lg bg-gray-100 overflow-hidden">
+
+                            <img
+                                src="1.jpg"
+                                alt="Dining"
+                                className="w-full h-48 object-cover"
+                            />
+
+                            <div className="p-5">
+
+                                <p className="text-gray-500 text-sm mb-2">
+                                    Dining | March 31, 2026
+                                </p>
+
+                                <p className="text-sky-500 font-medium mb-4">
+                                    Top 5 Fine Dining Experiences You Must Try
+                                </p>
+
+                                <div className="flex items-center gap-2">
+                                    <img
+                                        src="sideImage.png"
+                                        alt="Chef"
+                                        className="w-10 h-10 rounded-full object-cover"
+                                    />
+
+                                    <p>Chef John</p>
+                                </div>
+
+                            </div>
                         </div>
+                    ))}
+
+                </div>
+            </div>
+
+            {/* Table Booking Section */}
+            <div className="bg-sky-100 py-10 my-5">
+
+                <div className="flex flex-col md:flex-row items-center justify-between gap-8 w-[90%] lg:w-[80%] mx-auto">
+
+                    <div className="w-full md:w-1/2">
+                        <h3 className="text-sky-500 font-bold text-lg md:text-xl mb-2">
+                            RESERVE YOUR DINING EXPERIENCE
+                        </h3>
+
+                        <h1 className="text-black font-bold text-3xl md:text-4xl mb-4">
+                            Table Booking
+                        </h1>
+
+                        <p className="text-gray-500 text-base md:text-lg">
+                            Discover the perfect dining experience at our restaurant.
+                            From intimate dinners to special celebrations, we offer
+                            seamless reservations that ensure your dining experience
+                            is exactly as you envision. Our attentive staff is ready
+                            to accommodate your preferences and dietary requirements.
+                        </p>
                     </div>
-                    <div className="border-gray-500 rounded bg-gray-100">
-                        <img src="1.jpg" alt="logo" className="w-[400px] h-[200px] mb-3" />
-                        <p className="text-gray-500 pl-5">Dining | March 31,2026</p>
-                        <p className="text-sky-500 text-l pl-5">Top 5 Fine Dinning Experinces you Must Try</p>
-                        <div className="pl-5 flex flex-row gap-2 place-items-center mb-5">
-                            <img src="sideImage.png" alt="" className="w-10 h-10 rounded-full" />
-                            <p>Chef Jhon</p>
-                        </div>
-                    </div>
-                    <div className="border-gray-500 rounded bg-gray-100">
-                        <img src="1.jpg" alt="logo" className="w-[400px] h-[200px] mb-3" />
-                        <p className="text-gray-500 pl-5">Dining | March 31,2026</p>
-                        <p className="text-sky-500 text-l pl-5">Top 5 Fine Dinning Experinces you Must Try</p>
-                        <div className="pl-5 flex flex-row gap-2 place-items-center mb-5">
-                            <img src="sideImage.png" alt="" className="w-10 h-10 rounded-full" />
-                            <p>Chef Jhon</p>
-                        </div>
+
+                    <div className="w-full md:w-1/2 flex justify-center">
+                        <img
+                            src="waiter.jpg"
+                            alt="Waiter"
+                            className="w-[80%] md:w-full max-h-80 object-contain"
+                        />
                     </div>
 
                 </div>
+            </div>
 
-            </div>
-             <div className="bg-sky-100 min-h-[20%] pb-10 my-5  place-items-center">
-                
-                <div className="flex flex-col md:flex-row m-2  ml-50 justify-around item-center place-items-center">
-                  
-                    <div className="md:w-[50%] w-full m-2">
-                        <h3 className="text-sky-500 font-bold text-xl mb-2">RESERVE YOUR DINNING EXPERINCE</h3>
-                        <h1 className="text-black-500 font-bold text-4xl mb-4">Table Booking</h1>
-                        <p className="text-gray-500 text-l mb-2 ">Discover the prefect dining experinceat our restaurant.From intimate dinners to special celebrations, we offer seamless resevations that ensure your dining experince is exatly as you envision.Our attentive staff is ready to accommodate your preferences and directary requirements.</p>
-                        
-                    </div>
-                     <div className="md:w-[50%] w-full my-2">
-                        <img src="waiter.jpg" alt="cook image" className="w-[50%] h-[50%]"/>
-                    </div>
-                    
-                </div>
-                
-               
-            </div>
-            <div className="bg-white w-[70%] place-items-center mb-10">
-                <h3 className="font-bold text-sky-500">Get your Answer</h3>
-                <h1 className="font-bold text-4xl text-black-500">Frequently Asked Questions</h1>
-                <div className="flex flex-col md:flex-row m-2  ml-50 justify-around item-center place-items-center">
-                  <div className="md:w-[50%] w-full m-5">
-                        <img src="restro.jpg" alt="cook image"/>
-                    </div>
-                    <ul>
-                        <li>
-                            <div className="flex flex-row  place-items-center gap-5">
-                                <p className="font-bold text-l text-gray-800 w-[80%]" >
-                                    How does the resevation system work?</p>  
-                                      <p className="w-[20%]"><IoMdAdd className="text-sky-500 h-10"/></p>
-                                    
-                            </div>
-                        </li>
-                        <li>
-                            <div className="flex flex-row  place-items-center gap-5">
-                                <p className="font-bold text-l text-gray-800 w-[80%]" >
-                                    what is your cancellation policy?</p>  
-                                    <p className="w-[20%]"><IoMdAdd className="text-sky-500  h-10"/></p>
-                                    
-                                    
-                            </div>
-                        </li>
-                        <li>
-                            <div className="flex flex-row  place-items-center">
-                                <p className="font-bold text-l text-gray-800 w-[80%]" >
-                                    Do you accommodate special dietary requirements?</p>  
-                                    <p className="w-[20%]"><IoMdAdd className="text-sky-500 h-10"/></p>
-                                    
-                            </div>
-                        </li>
-                        <li>
-                            <div className="flex flex-row  place-items-center">
-                                <p className="font-bold text-l text-gray-800 w-[80%]" >
-                                    can i make group resevations?</p>  
-                                    <p className="w-[20%]"><IoMdAdd className="text-sky-500 h-10"/></p>
-                                    
-                            </div>
-                        </li>
-                        
-                    </ul>
-                     
-                    
+            {/* FAQ Section */}
+            <div className="w-[95%] md:w-[85%] lg:w-[75%] mx-auto mb-10">
+
+                <div className="text-center mb-8">
+                    <h3 className="font-bold text-sky-500">
+                        Get your Answer
+                    </h3>
+
+                    <h1 className="font-bold text-2xl md:text-4xl text-black">
+                        Frequently Asked Questions
+                    </h1>
                 </div>
 
+                <div className="flex flex-col md:flex-row items-center gap-8">
+
+                    <div className="w-full md:w-1/2">
+                        <img
+                            src="restro.jpg"
+                            alt="Restaurant"
+                            className="w-full rounded-lg object-cover"
+                        />
+                    </div>
+
+                    <div className="w-full md:w-1/2">
+
+                        <ul className="divide-y divide-gray-200">
+
+                            {[
+                                "How does the reservation system work?",
+                                "What is your cancellation policy?",
+                                "Do you accommodate special dietary requirements?",
+                                "Can I make group reservations?"
+                            ].map((question, index) => (
+
+                                <li key={index} className="py-5">
+
+                                    <div className="flex items-center justify-between gap-3">
+
+                                        <p className="font-bold text-base md:text-lg text-gray-800">
+                                            {question}
+                                        </p>
+
+                                        <IoMdAdd className="text-sky-500 h-8 w-8 shrink-0" />
+
+                                    </div>
+
+                                </li>
+
+                            ))}
+
+                        </ul>
+
+                    </div>
+
+                </div>
             </div>
-            <Footer/> 
-           
+
+            <Footer />
+
         </div>
-    )
+    );
 }
