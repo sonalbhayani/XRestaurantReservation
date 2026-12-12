@@ -54,8 +54,8 @@ export default function BookingModal({ restaurant, onClose }) {
             city: restaurant.city,
             state: restaurant.state,
             rating: restaurant.rating,
-            date,
-            time,
+            bookingDate:date,
+            bookingTime:time,
             createdAt: new Date().toISOString()
         };
 

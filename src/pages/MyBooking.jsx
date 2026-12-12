@@ -87,11 +87,11 @@ export default function MyBooking() {
                                         <div className="flex md:flex-row flex-col gap-2 sm:items-start sm:justify-start shrink-0">
 
                                             <button className="outline outline-1 outline-offset-2 outline-sky-500 text-sky-500 px-3 py-1 rounded text-sm">
-                                                {ele.time}
+                                                {ele.bookingTime}
                                             </button>
 
                                             <button className="outline outline-1 outline-offset-2 outline-green-500 text-green-500 px-3 py-1 rounded text-sm">
-                                                {ele.date}
+                                                {ele.bookingDate}
                                             </button>
 
                                         </div>

@@ -37,17 +37,14 @@ export default function Search() {
 
                 <div className="w-[95%] md:w-[85%] lg:w-[70%] mx-auto">
                     {restroList.length!==0 &&
-                    <div>
-                        <h1 className="pt-2 text-lg md:text-xl font-semibold">
+                     <h1 className="pt-2 text-lg md:text-xl font-semibold">
                             {restroList.length} restaurants available in {city}
                         </h1>
+                        }
+                   
                         <p className="text-gray-500 pt-3 text-sm md:text-base">
                             Book tables with minimum wait-time & verified restaurant details
                         </p>
-                        </div>
-                        }
-                   
-
                    
 
                     <div className="flex flex-col lg:flex-row gap-5 mt-4">
