@@ -16,9 +16,9 @@ export default function MyBooking() {
                 <NavBar />
 
                 <div className="w-[95%] md:w-[85%] lg:w-[70%] mx-auto mt-6 md:mt-10">
-                    <h2 className="pt-5 text-xl md:text-2xl font-bold">
+                    <h1 className="pt-5 text-xl md:text-2xl font-bold">
                         My Bookings
-                    </h2>
+                    </h1>
                 </div>
 
                 <div className="bg-white w-[95%] md:w-[85%] lg:w-[70%] mx-auto mt-6 md:mt-10 rounded-lg p-3 md:p-0">
