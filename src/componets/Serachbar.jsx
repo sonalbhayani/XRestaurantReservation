@@ -21,27 +21,31 @@ export default function Serachbar() {
     return (
         <div className="bg-white w-[90%] md:w-[70%] p-6 md:pt-10 rounded-xl mx-auto relative z-10">
     <div className="flex flex-col md:flex-row gap-3 items-center justify-center">
-        <SelectBox
+        <div  id="state">
+            <SelectBox
             placeholder="State"
             name="state"
-            id="state"
+           
             options={stateList}
             value={state}
             className="w-full"
              disabled={false}
              setFunction={setState}
         />
-
+        </div>
+        
+ <div  id="city">
         <SelectBox
             placeholder="City"
             name="city"
-            id="city"
+            
             options={citiesList}
             value={city}
             className="w-full"
             disabled={disable}
               setFunction={setCity}
         />
+        </div>
 
         <Button data="Search" id="searchBtn" onClick={handleClick}/>
     </div>
